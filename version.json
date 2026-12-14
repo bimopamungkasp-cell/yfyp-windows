@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "notes": "Versi pertama YourFiveYear untuk Windows: app desktop + island timer di atas layar.",
+  "version": "1.2.0",
+  "notes": "💬 Chat Bubble AI Coach + 🤖 Jembatan OpenBot (Asisten YFYP) + pintasan cepat Ctrl+Shift+Space dari layar mana aja + Dynamic Island tetap siap buat klik Chat Coach walau tanpa timer.",
   "url": "https://github.com/bimopamungkasp-cell/yfyp-windows/releases/latest/download/YourFiveYear-Setup.exe"
 }
